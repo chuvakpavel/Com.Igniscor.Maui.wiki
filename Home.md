@@ -9,6 +9,22 @@ Available on **NuGet**: https://www.nuget.org/packages/Com.Igniscor.Maui.RadialP
 
 Install into your cross-platform project.
 
+# Usage radial progress bar
+
+```c#
+using RadialProgressBarControl;
+
+...
+public static MauiApp CreateMauiApp()
+{
+    var builder = MauiApp.CreateBuilder();
+    builder
+        .UseMauiApp<App>()
+        .UseRadialProgressBarControl()
+        ...
+}
+```
+
 ***
 # _*Com.Igniscor.Maui.Progressbar*_
 
@@ -19,6 +35,22 @@ Install into your cross-platform project.
 Available on **NuGet**: https://www.nuget.org/packages/Com.Igniscor.Maui.ProgressBar
 
 Install into your cross-platform project.
+
+# Usage progress bar
+
+```c#
+using ProgressBarControl;
+
+...
+public static MauiApp CreateMauiApp()
+{
+    var builder = MauiApp.CreateBuilder();
+    builder
+        .UseMauiApp<App>()
+        .UseProgressBarControl()
+        ...
+}
+```
 
 ***
 
@@ -31,6 +63,22 @@ Install into your cross-platform project.
 Available on **NuGet**: https://www.nuget.org/packages/Com.Igniscor.Maui.DonutChart
 
 Install into your cross-platform project.
+
+# Usage donut chart
+
+```c#
+using DonutChartControl;
+
+...
+public static MauiApp CreateMauiApp()
+{
+    var builder = MauiApp.CreateBuilder();
+    builder
+        .UseMauiApp<App>()
+        .UseDonutChartControl()
+        ...
+}
+```
 
 ***
 
