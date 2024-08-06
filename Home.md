@@ -82,7 +82,7 @@ public static MauiApp CreateMauiApp()
 
 ***
 
-# Com.Igniscor.Maui.Helpers
+# _Com.Igniscor.Maui.Helpers_
 
 **Com.Igniscor.Maui.Helpers** - is a cross-platform _Maui plugin_, allowing you convert device independent units to pixels.
 
