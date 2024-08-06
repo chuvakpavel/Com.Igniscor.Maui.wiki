@@ -1,4 +1,10 @@
-## Examples
+# Description
+
+`RadialProgressBar` is a radial progres bar with wide range of customizations.
+
+***
+
+# Examples
 
 ![AndRaidRadialProgressBardemo](https://github.com/chuvakpavel/Com.Igniscor.Maui/blob/main/WikiFiles/RadialProgressBar/GradientRadialProgressBarExperementAndroid.gif)
 ![IOSRadialProgressBardemo](https://github.com/chuvakpavel/Com.Igniscor.Maui/blob/main/WikiFiles/RadialProgressBar/GradientRadialProgressBarExperementIOS.gif)
@@ -25,9 +31,9 @@
 
 ***
 
-## Propertes
+# Propertes
 
-### StartAngle Property
+## StartAngle Property
 
 A `float` value representing start angel from where starts filing of the progress bar. Default value 0.0f.
 
@@ -45,7 +51,7 @@ or
    ... />
 ```
 
-### SweepAngle Property
+## SweepAngle Property
 
 A `float` value representing the angle of the arc. Default value 90f.
 
@@ -63,7 +69,7 @@ or
    ... />
 ```
 
-### PercentageValue Property
+## PercentageValue Property
 
 A `float` value representing the progress bar filling from 0 to 1. Default value 0.0f.
 
@@ -81,7 +87,7 @@ or
    ... />
 ```
 
-### BarWidth Property
+## BarWidth Property
 
 Gradient colors for progress and background. If you don't want to use a gradient, just set the "start" and "end" colors to the same value. Expected `Maui.Graphics.Color`.
 
