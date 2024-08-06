@@ -1,12 +1,12 @@
-## Description
+# Description
 
-GradientProgressBar is a simple, highly customizable progress bar.
+`GradientProgressBar` is a simple, highly customizable progress bar.
 
-DetailedGradientProgressBar inherits from GradientProgressBar and adds text.
+`DetailedGradientProgressBar` inherits from GradientProgressBar and adds text.
 
 ***
 
-## Examples
+# Examples
 
 Horizontal:
 
@@ -111,13 +111,13 @@ Vertical:
 
 ***
 
-## Propertes
+# Propertes
 
-### GradientProgressBar
+## GradientProgressBar
 
-#### Orientation property  
+### Orientation property  
   
-_ProgressBarControl.ProgressBarOrientation_ value representing Orientation of the progress bar. The default value of this property is Horizontal.
+A `ProgressBarControl.ProgressBarOrientation` value representing Orientation of the progress bar. The default value Horizontal.
 
 ```c#
 var progressBar = new GradienProgressBar
@@ -133,8 +133,8 @@ or
    ... />
 ```
 
-#### PecentageValue property    
-_Float_ value representing the progress bar filling from 0 to 1. Default value 0.0f.
+### PecentageValue property    
+A `float` value representing the progress bar filling from 0 to 1. Default value 0.0f.
 
 ```c#
 var progressBar = new GradienProgressBar
@@ -150,8 +150,8 @@ or
    ... />
 ```
 
-#### OuterCornerRadius Property    
-_Float_ value representing the corner radius for the background stripe. Default value 5f
+### OuterCornerRadius Property    
+A `float` value representing the corner radius for the background stripe. Default value 5f
 
 ```c#
 var progressBar = new GradienProgressBar
@@ -167,8 +167,8 @@ or
    ... />
 ```
 
-#### InnerCornerRadiusProperty    
-_Float_ value representing the corner radius to fill the progress bar with.
+### InnerCornerRadiusProperty    
+A `float` value representing the corner radius to fill the progress bar with.
 
 ```c#
 var progressBar = new GradienProgressBar
@@ -185,8 +185,8 @@ or
 ```
 
 
-#### Colors Bindable Properties    
-Gradient colors for text, progress, background. If you don't want to use a gradient, just set the "start" and "end" colors to the same value. Expected _Maui.Graphics.Color_.
+### Colors Bindable Properties    
+Gradient colors for text, progress, background. If you don't want to use a gradient, just set the "start" and "end" colors to the same value. Expected `Maui.Graphics.Color`.
 
 ```c#
 var progressBar = new GradienProgressBar
@@ -208,13 +208,11 @@ or
    ... />
 ```
 
-***
+## DetailedGradientProgressBar
 
-### DetailedGradientProgressBar
+### FontSize property
 
-#### FontSize property
-
-_Float_ value representing the size of the font. Default value 12f.
+A `float` value representing the size of the font. Default value 12f.
 
 ```c#
 var progressBar = new DetailedGradientProgressBar
@@ -230,8 +228,8 @@ or
    ... />
 ```
 
-#### StringFormat property
-_String_ value representing the format of the progress bar string. Default value "{0:0%}".
+### StringFormat property
+A `string` value representing the format of the progress bar string. Default value "{0:0%}".
 
 ```c#
 var progressBar = new DetailedGradientProgressBar
@@ -247,8 +245,8 @@ or
    ... />
 ```
 
-#### Colors Bindable Properties    
-Gradient colors for text, progress, background. If you don't want to use a gradient, just set the "Primary" and "Secondary" colors to the same value. Expected _Maui.Graphics.Color_.
+### Colors Bindable Properties    
+Gradient colors for text, progress, background. If you don't want to use a gradient, just set the "Primary" and "Secondary" colors to the same value. Expected `Maui.Graphics.Color`.
 
 ```c#
 var progressBar = new GradienProgressBar
