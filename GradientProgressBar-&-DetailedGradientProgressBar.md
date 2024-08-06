@@ -265,3 +265,17 @@ or
 ```
 
 ***
+
+# ProgressBarOrientation
+
+## Description
+
+Enum to define the orientation of the progress bar.
+
+## Possible value
+
+ Horizontal - default value
+
+ Vertical
+
+***
